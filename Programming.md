@@ -8,3 +8,10 @@
 | image-20220630000000 | 2022.6.30 | plotly ticks の日付表示を調整する | <img src="https://github.com/user-attachments/assets/d9f148de-50ee-4e77-9205-a4730ab4fd89" width=100></img> | https://github.com/user-attachments/assets/d9f148de-50ee-4e77-9205-a4730ab4fd89 | Created at Notebook |
 | image-20230128000000 | 2023.1.28 | Tableau データソースの重複 1 | <img src="https://github.com/user-attachments/assets/8d584311-d428-4aa3-9362-74f0425d4bc3" width=100></img> | https://github.com/user-attachments/assets/8d584311-d428-4aa3-9362-74f0425d4bc3 | Screenshot |
 | image-20230128000001 | 2023.1.28 | Tableau データソースの重複 2 | <img src="https://github.com/user-attachments/assets/d9836322-2b91-4476-9aab-03ebfb94bcd6" width=100></img> | https://github.com/user-attachments/assets/d9836322-2b91-4476-9aab-03ebfb94bcd6 | Screenshot |
+| image-20230912000000 | 2023.9.12 | shap 重要度を可視化 1 | <img src="https://github.com/user-attachments/assets/60e7c13f-92e0-4231-892a-f1adc19df42d" width=100></img> | https://github.com/user-attachments/assets/60e7c13f-92e0-4231-892a-f1adc19df42d | Created at Notebook |
+| image-20230912000001 | 2023.9.12 | shap インスタンスごとに可視化 | <img src="https://github.com/user-attachments/assets/a071fa99-f1aa-44f5-b411-be266c332245" width=100></img> | https://github.com/user-attachments/assets/a071fa99-f1aa-44f5-b411-be266c332245 | Created at Notebook |
+| image-20230912000002 | 2023.9.12 | shap 重要度を可視化 2 | <img src="https://github.com/user-attachments/assets/49b68c97-d833-45e7-a755-1efb019ed532" width=100></img> | Created at Notebook |
+| image-20230912000003 | 2023.9.12 | shap beeswarm plot で可視化 | 
+![Uploading 267257619-2c3ae4a7-4767-4520-9982-82ff9cec9698.png…]()
+
+
