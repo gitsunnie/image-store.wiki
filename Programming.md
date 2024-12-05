@@ -11,7 +11,10 @@
 | image-20230912000000 | 2023.9.12 | shap 重要度を可視化 1 | <img src="https://github.com/user-attachments/assets/60e7c13f-92e0-4231-892a-f1adc19df42d" width=100></img> | https://github.com/user-attachments/assets/60e7c13f-92e0-4231-892a-f1adc19df42d | Created at Notebook |
 | image-20230912000001 | 2023.9.12 | shap インスタンスごとに可視化 | <img src="https://github.com/user-attachments/assets/a071fa99-f1aa-44f5-b411-be266c332245" width=100></img> | https://github.com/user-attachments/assets/a071fa99-f1aa-44f5-b411-be266c332245 | Created at Notebook |
 | image-20230912000002 | 2023.9.12 | shap 重要度を可視化 2 | <img src="https://github.com/user-attachments/assets/49b68c97-d833-45e7-a755-1efb019ed532" width=100></img> | Created at Notebook |
-| image-20230912000003 | 2023.9.12 | shap beeswarm plot で可視化 | 
-![Uploading 267257619-2c3ae4a7-4767-4520-9982-82ff9cec9698.png…]()
+| image-20230912000003 | 2023.9.12 | shap beeswarm plot で可視化 1 | <img src="https://github.com/user-attachments/assets/f10f1762-d774-4875-a210-9f9c14473e8c" width=100></img> | https://github.com/user-attachments/assets/f10f1762-d774-4875-a210-9f9c14473e8c | Created at Notebook |
+| image-20230912000004 | 2023.9.12 | shap beeswarm plot で可視化 2 | <img src="https://github.com/user-attachments/assets/c1f3b62c-1b8b-48e8-8f5d-e4f3fba90770" width=100></img> | https://github.com/user-attachments/assets/c1f3b62c-1b8b-48e8-8f5d-e4f3fba90770 | Create at Notebook |
+| image-20230912000005 | 2023.9.12 | shap PD の可視化 | <img src="https://github.com/user-attachments/assets/822db6ff-0c0c-4bfa-be6c-053a53abcba6" width=100></img> | https://github.com/user-attachments/assets/822db6ff-0c0c-4bfa-be6c-053a53abcba6 | Created at Notebook |
+
+
 
 
