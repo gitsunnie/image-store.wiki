@@ -15,7 +15,7 @@
 | image-20230912000004 | 2023.9.12 | shap beeswarm plot で可視化 2 | <img src="https://github.com/user-attachments/assets/c1f3b62c-1b8b-48e8-8f5d-e4f3fba90770" width=100></img> | https://github.com/user-attachments/assets/c1f3b62c-1b8b-48e8-8f5d-e4f3fba90770 | Create at Notebook |
 | image-20230912000005 | 2023.9.12 | shap PD の可視化 | <img src="https://github.com/user-attachments/assets/822db6ff-0c0c-4bfa-be6c-053a53abcba6" width=100></img> | https://github.com/user-attachments/assets/822db6ff-0c0c-4bfa-be6c-053a53abcba6 | Created at Notebook |
 | image-20231113000000 | 2023.11.13 | plotly 余白の調整 | <img src="https://github.com/user-attachments/assets/f24b96cf-3243-4eea-a5c4-2bcd7cdfcab3" width=100></img> | <https://github.com/user-attachments/assets/f24b96cf-3243-4eea-a5c4-2bcd7cdfcab3> | Created at Notebook |
-| image-20240920000000 | 2024.9.20 | matplotlib Histogram | <img src="https://github.com/user-attachments/assets/249cf874-078f-4da9-aaf4-e9e23a2997b3" width=100></img> | Created at Notebook |
+| image-20240920000000 | 2024.9.20 | matplotlib Histogram | <img src="https://github.com/user-attachments/assets/249cf874-078f-4da9-aaf4-e9e23a2997b3" width=100></img> | https://github.com/user-attachments/assets/249cf874-078f-4da9-aaf4-e9e23a2997b3 | Created at Notebook |
 
 
 
