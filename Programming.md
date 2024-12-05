@@ -1,8 +1,8 @@
 | ID | Date | Description | Image | Link | Source |
 | --- | --- | --- | --- | --- | --- |
-| image-20210803000000 | 2021.8.3 | matplotlib Pnadas からの描画 | 
-![127962658-feee011b-1ff4-4547-b5a6-ff3d049c1bf0]()
-
+| image-20210803000000 | 2021.8.3 | matplotlib Pnadas からの描画 | <img src="https://github.com/user-attachments/assets/6e0112ed-a868-4aeb-bfc0-25c3c5bb162a" width=100></img> | https://github.com/user-attachments/assets/6e0112ed-a868-4aeb-bfc0-25c3c5bb162a | Created at Notebook |
+| image-20210819000000 | 2021.8.19 | matplotlib 指数表記 | <img src="https://github.com/user-attachments/assets/fe5ca6cc-38ed-4a8f-b260-cd999a2859bd" width=100></img> | https://github.com/user-attachments/assets/fe5ca6cc-38ed-4a8f-b260-cd999a2859bd | Created at Notebook |
+| image-20210825000000 | 2021.8.25 | matplotlib 2つの DataFrame から描画 | <img src="https://github.com/user-attachments/assets/911c0351-f08a-42f6-8a5e-280fcdbb505c" width=100></img> | https://github.com/user-attachments/assets/911c0351-f08a-42f6-8a5e-280fcdbb505c | Create at Notebook |
 | image-20211209000000 | 2021.12.9 | matplotlib 年別推移 | <img src="https://github.com/user-attachments/assets/9a25c3a9-c8e1-452e-b851-968ffa45a4ed" width=100></img> | https://github.com/user-attachments/assets/9a25c3a9-c8e1-452e-b851-968ffa45a4ed | Created at Notebook |
 | image-20211209000001 | 2021.12.9 | matplotlib 年別推移 | <img src="https://github.com/user-attachments/assets/70848a10-ccfb-4963-82cd-f2251f57b107" width=100></img> | https://github.com/user-attachments/assets/70848a10-ccfb-4963-82cd-f2251f57b107 | Created at Notebook |
 | image-20211223000000 | 2021.12.23 | plotly 基礎仕様 | <img src="https://github.com/user-attachments/assets/9d62791c-4d8f-461c-a2d3-ed931ac7ab3d" width=100></img> | https://github.com/user-attachments/assets/9d62791c-4d8f-461c-a2d3-ed931ac7ab3d | Created at Notebook |
