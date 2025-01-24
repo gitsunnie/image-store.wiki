@@ -10,8 +10,6 @@
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 
-![スクリーンショット 2025-01-24 19 48 51](https://github.com/user-attachments/assets/bc180374-6f06-4208-aeba-193707c20f32)
-
 
 
 
