@@ -2,4 +2,21 @@
 
 | ID | Date | Description | Image | Link | Source |
 | --- | --- | --- | --- | --- | --- |
-| image-20241216171422 | 2024.12.16 | サンデーうぇぶりの仕様変更 | <img src="https://github.com/user-attachments/assets/ebeb04f6-8eb4-4985-9529-2795af55d778" width=100></img> | https://github.com/user-attachments/assets/ebeb04f6-8eb4-4985-9529-2795af55d778 | [サンデーうぇぶり 葬送のフリーレン 第138話 逆賊](https://www.sunday-webry.com/episode/2550912964939555144) |
+| image-20241216171422 | 2024.12.16 | サンデーうぇぶりの仕様変更 | <img src="https://github.com/user-attachments/assets/ebeb04f6-8eb4-4985-9529-2795af55d778" width=100></img> | <https://github.com/user-attachments/assets/ebeb04f6-8eb4-4985-9529-2795af55d778> | [サンデーうぇぶり 葬送のフリーレン 第138話 逆賊](https://www.sunday-webry.com/episode/2550912964939555144) |
+
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+![スクリーンショット 2025-01-24 19 51 48]()
+
+## Jerseys
+
+| ID | Date | Description | Image | Link | Source |
+| --- | --- | --- | --- | --- | --- |
+| image-20250205141810 | 2025.2.5 | Argentina 2024 50th Anniversary の Artecolor 製ネームシート例 | <img src="https://github.com/user-attachments/assets/05ad2315-126b-40de-8238-62f9b7963b50" width=100></img> | <"https://github.com/user-attachments/assets/05ad2315-126b-40de-8238-62f9b7963b50> | [Post by @football_shop12, X](https://x.com/football_shop12/status/1870429045562998909) |
+| image-20250205141850 | Argentina 2024 50th Anniversary の dekoGraphics 製ネームシート例 | <img src="https://github.com/user-attachments/assets/c54009b1-da4b-4a1d-a044-d093309867de" width=100></img> | <https://github.com/user-attachments/assets/c54009b1-da4b-4a1d-a044-d093309867de> | [OFFICIAL L.MARTINEZ #22 Adidas X Argentina AFA 50th Anniversary PRINT, My-Soccer](https://www.my-soccer.com/product/official-lmartinez-22-adidas-x-argentina-afa-50th-anniversary-print) |
+
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+
