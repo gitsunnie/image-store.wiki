@@ -31,8 +31,7 @@
 | ID | Date | Description | Image | Link | Source |
 | --- | --- | --- | --- | --- | --- |
 | image-20250502101446 | 2025.5.2 | 大阪万博 2025 パビリオン予約 概要 | <img src="https://github.com/user-attachments/assets/3c0b8637-766b-43af-a6fb-23d9f8b14653" width=100></img> | <https://github.com/user-attachments/assets/3c0b8637-766b-43af-a6fb-23d9f8b14653> | EXPO 2025 大阪・関西万博公式Webサイト |
-
-
+| image-20250502114818 | 2025.5.2 | 大阪万博 2025 当日予約端末設置場所 | <img src="https://github.com/user-attachments/assets/3ece5764-2855-4e62-8092-29af9090f6e4" width=100></img> | <https://github.com/user-attachments/assets/3ece5764-2855-4e62-8092-29af9090f6e4> | EXPO 2025 大阪・関西万博公式Webサイト |
 
 
 
