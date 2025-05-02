@@ -26,6 +26,11 @@
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 
+## Trips
+
+| ID | Date | Description | Image | Link | Source |
+| --- | --- | --- | --- | --- | --- |
+| image-20250502101446 | 2025.5.2 | 大阪万博 2025 パビリオン予約 概要 | <img src="https://github.com/user-attachments/assets/3c0b8637-766b-43af-a6fb-23d9f8b14653" width=100></img> | <https://github.com/user-attachments/assets/3c0b8637-766b-43af-a6fb-23d9f8b14653> | EXPO 2025 大阪・関西万博公式Webサイト |
 
 
 
