@@ -33,7 +33,14 @@
 | --- | --- | --- | --- | --- | --- |
 | image-20250324103325 | 2025.3.24 | Google Sheets API 設定画面 | <img src="https://github.com/user-attachments/assets/6c9ca255-57b5-4905-9939-12c6d3b71d02" width=100></img> | <https://github.com/user-attachments/assets/6c9ca255-57b5-4905-9939-12c6d3b71d02> | - |
 
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 
+## Behaviors
+
+| ID | Date | Description | Image | Link | Source |
+| --- | --- | --- | --- | --- | --- |
+| image-20250701145226 | 2025.7.1 | The Sun が CAPTCHA を導入した様子 | <img src="https://github.com/user-attachments/assets/1c8c52fd-cb82-4b16-8abe-05f7a110bc0a" width=100></img> | <https://github.com/user-attachments/assets/1c8c52fd-cb82-4b16-8abe-05f7a110bc0a> | - |
 
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
