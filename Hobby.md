@@ -26,6 +26,8 @@
 | image-20250626105439 | 2025.6.26 | Manchester City 2019/20 125th Anniversary Replica #17 Kevin De Bruyne, STROVER の画像 | <img src="https://github.com/user-attachments/assets/a13928a7-1b2b-43ec-aced-88c888adc368" width=100></img> | <https://github.com/user-attachments/assets/a13928a7-1b2b-43ec-aced-88c888adc368> | strover_korea, Instagram |
 | image-20250626105438 | 2025.6.26 | Tottenham Hotspur 2021/22 Home Replica #7 Son Heung-Min Premier League, STROVER の画像 | <img src="https://github.com/user-attachments/assets/7b0e4289-39ba-42b0-9876-da554bb786c0" width=100></img> | <https://github.com/user-attachments/assets/7b0e4289-39ba-42b0-9876-da554bb786c0> | strover_korea, Instagram |
 | image-20250626105439 | 2025.6.26 | Chelsea 2021/22 Home Player Issue #7 Ngolo Kante UEFA Champions League, STROVER の画像 | <img src="https://github.com/user-attachments/assets/01f5cfac-f690-4831-a105-0fbac603e3a8" width=100></img> | <https://github.com/user-attachments/assets/01f5cfac-f690-4831-a105-0fbac603e3a8> | strover_korea, Instagram |
+| image-20250713215501 | 2025.7.13 | Manchester City 2025/26 Club World Cup Away 1 | <!-- --> <img src="https://github.com/user-attachments/assets/b5d2c8ab-da9b-40e9-8074-43d25f6b58e5" width=100></img> | <https://github.com/user-attachments/assets/b5d2c8ab-da9b-40e9-8074-43d25f6b58e5> | Manchester City Official |
+| image-20250713215601 | 2025.7.13 | Manchester City 2025/26 Club World Cup Away 2 | <!-- --> <img src="https://github.com/user-attachments/assets/f7f9f3d6-8330-47e2-a2b5-b7ce0c6bc4fe" width=100></img> | <https://github.com/user-attachments/assets/f7f9f3d6-8330-47e2-a2b5-b7ce0c6bc4fe> | Manchester City Official |
 
 
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
