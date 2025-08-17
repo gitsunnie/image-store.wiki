@@ -29,7 +29,7 @@
 | image-20250713215501 | 2025.7.13 | Manchester City 2025/26 Club World Cup Away 1 | <!-- --> <img src="https://github.com/user-attachments/assets/b5d2c8ab-da9b-40e9-8074-43d25f6b58e5" width=100></img> | <https://github.com/user-attachments/assets/b5d2c8ab-da9b-40e9-8074-43d25f6b58e5> | Manchester City Official |
 | image-20250713215601 | 2025.7.13 | Manchester City 2025/26 Club World Cup Away 2 | <!-- --> <img src="https://github.com/user-attachments/assets/f7f9f3d6-8330-47e2-a2b5-b7ce0c6bc4fe" width=100></img> | <https://github.com/user-attachments/assets/f7f9f3d6-8330-47e2-a2b5-b7ce0c6bc4fe> | Manchester City Official |
 | image-20250717165840 | 2025.7.17 | Ulsan HD FC 2025 1996 Newtro | <!-- --> <img src="https://github.com/user-attachments/assets/83f7bb99-7548-4265-ac7c-5ddfc178b77d" width=100></img> | <https://github.com/user-attachments/assets/83f7bb99-7548-4265-ac7c-5ddfc178b77d> | [Ulsan HD FC](https://uhdshop.co.kr/product/UHFC_2025_uniform_newtro_playerver) |
-
+| image-20250818015300 | 2025.8.18 | Borussia Monchengladbach 125th Anniversary Jersey Report | <!-- --> <img src="https://github.com/user-attachments/assets/43979cfb-f0e6-4a52-ab18-a0da7271349a" width=100></img> | <https://github.com/user-attachments/assets/43979cfb-f0e6-4a52-ab18-a0da7271349a> | [Borussia Monchengladbach](https://shop.borussia.de/en-int/p/anniversary-jersey-125-years-5103) |
 
 
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
