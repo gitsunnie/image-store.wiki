@@ -3,10 +3,14 @@
 | ID | Date | Description | Image | Link | Source |
 | --- | --- | --- | --- | --- | --- |
 | image-20241216171422 | 2024.12.16 | サンデーうぇぶりの仕様変更 | <img src="https://github.com/user-attachments/assets/ebeb04f6-8eb4-4985-9529-2795af55d778" width=100></img> | <https://github.com/user-attachments/assets/ebeb04f6-8eb4-4985-9529-2795af55d778> | [サンデーうぇぶり 葬送のフリーレン 第138話 逆賊](https://www.sunday-webry.com/episode/2550912964939555144) |
+| image-20251217140607 | 2025.12.17 | ヤンマガ Web の表示順変更 1 | <img src="https://github.com/user-attachments/assets/2c07ef58-b630-42dc-88c1-b5fbaba77ccf" width=100></img> | <https://github.com/user-attachments/assets/2c07ef58-b630-42dc-88c1-b5fbaba77ccf> | [ヤンマガ Web 月曜日のたわわ](https://yanmaga.jp/comics/%E6%9C%88%E6%9B%9C%E6%97%A5%E3%81%AE%E3%81%9F%E3%82%8F%E3%82%8F) |
+| image-20251217140608 | 2025.12.17 | ヤンマガ Web の表示順変更 2 | <img src="https://github.com/user-attachments/assets/5646af4b-3152-4b14-bbd3-d9277439dc1d" width=100></img> | <https://github.com/user-attachments/assets/5646af4b-3152-4b14-bbd3-d9277439dc1d> | [ヤンマガ Web 月曜日のたわわ](https://yanmaga.jp/comics/%E6%9C%88%E6%9B%9C%E6%97%A5%E3%81%AE%E3%81%9F%E3%82%8F%E3%82%8F) |
 
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+
+
 
 
 ## Jerseys
