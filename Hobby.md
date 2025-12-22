@@ -44,7 +44,13 @@
 
 | ID | Date | Description | Image | Link | Source |
 | --- | --- | --- | --- | --- | --- |
-| image-20251222135533 | 2025.12.22 | ワーホリ 1 | <img src="https://github.com/user-attachments/assets/94d6411d-4e88-4f14-8777-6c545d2aff1f" width=100></img> | <https://github.com/user-attachments/assets/94d6411d-4e88-4f14-8777-6c545d2aff1f> | [「4針ですかね、縫いました」日本の若者を食い物にする「豪ワーホリのリアル」...アジア出身者を意図的にターゲットに, 本田 歩 (NNA オーストラリア記者、シドニー在住), Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image-20251222135533 | 2025.12.22 | カブルチャーのイチゴ農場で賃金カットや未払いに遭った高橋　MIHO WATANABE FOR NEWSWEEK JAPAN | <img src="https://github.com/user-attachments/assets/94d6411d-4e88-4f14-8777-6c545d2aff1f" width=100></img> | <https://github.com/user-attachments/assets/94d6411d-4e88-4f14-8777-6c545d2aff1f> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image-20251222140054 | 2025.12.22 | 日本に帰国した岡野 MIYOKO FUKUSHIMAｰNEWSWEEK JAPAN | <img src="https://github.com/user-attachments/assets/cfb89fad-365e-4029-9b37-d38c6f4d9738" width=100></img> | <https://github.com/user-attachments/assets/cfb89fad-365e-4029-9b37-d38c6f4d9738> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 
