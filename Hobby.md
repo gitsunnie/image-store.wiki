@@ -46,17 +46,26 @@
 | --- | --- | --- | --- | --- | --- |
 | image-20251222135533 | 2025.12.22 | カブルチャーのイチゴ農場で賃金カットや未払いに遭った高橋　MIHO WATANABE FOR NEWSWEEK JAPAN | <img src="https://github.com/user-attachments/assets/94d6411d-4e88-4f14-8777-6c545d2aff1f" width=100></img> | <https://github.com/user-attachments/assets/94d6411d-4e88-4f14-8777-6c545d2aff1f> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
 | image-20251222140054 | 2025.12.22 | 日本に帰国した岡野 MIYOKO FUKUSHIMAｰNEWSWEEK JAPAN | <img src="https://github.com/user-attachments/assets/cfb89fad-365e-4029-9b37-d38c6f4d9738" width=100></img> | <https://github.com/user-attachments/assets/cfb89fad-365e-4029-9b37-d38c6f4d9738> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image-20251222142105 | 2025.12.22 | 岡野は、肉の解体工場で働いていた際に腕に切り傷を負ったり (写真)、爪が剝がれたりした MIYOKO FUKUSHIMAｰNEWSWEEK JAPAN | <img src="https://github.com/user-attachments/assets/ffdb0170-7eca-40ae-9193-c4cacaddac2a" width=100></img> | <https://github.com/user-attachments/assets/ffdb0170-7eca-40ae-9193-c4cacaddac2a> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image-20251222142517 | 2025.12.22 | 岡野の爪 COURTESY OF TOSHIHIRO OKANO | <img src="https://github.com/user-attachments/assets/2ed2e1ab-3f64-44ba-aeaa-c2c65c114fe5" width=100></img> | <https://github.com/user-attachments/assets/2ed2e1ab-3f64-44ba-aeaa-c2c65c114fe5> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image-20251222142910 | 2025.12.22 | ドラゴンフルーツの収穫も経験した岡野 COURTESY OF TOSHIHIRO OKANO | <img src="https://github.com/user-attachments/assets/30727483-b33f-49e1-9602-6b755f22c857" width=100></img> | <https://github.com/user-attachments/assets/30727483-b33f-49e1-9602-6b755f22c857> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image-20251222143353 | 2025.12.22 | 気温38度の農場で毎日8～10時間除草剤をまいた坂本 | <img src="https://github.com/user-attachments/assets/adf2c77b-8a8e-48d9-91a1-4af2e701a629" width=100></img> | <https://github.com/user-attachments/assets/adf2c77b-8a8e-48d9-91a1-4af2e701a629> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568088.php) |
+| image-20251222144208 | 2025.12.22 | 伊勢は合計10カ所の農場に勤務 COURTESY OF MISAKO ISE | <img src="https://github.com/user-attachments/assets/8eadf62c-99ca-44dd-8dd8-f1fe0c3f4a2b" width=100></img> | <https://github.com/user-attachments/assets/8eadf62c-99ca-44dd-8dd8-f1fe0c3f4a2b> | [Newsweek 日本版 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568096.php) |
+| image-20251222144851 | 2025.12.22 | ILLUSTRATION BY EKLER/SHUTTERSTOCK | <img src="https://github.com/user-attachments/assets/9f8d6a65-0c16-4c0c-a4dc-a4b4f8acdedf" width=100></img> | <https://github.com/user-attachments/assets/9f8d6a65-0c16-4c0c-a4dc-a4b4f8acdedf> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
 
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+
+
+
 
 ## Trips
 
