@@ -55,14 +55,21 @@
 | image-20251222145600 | 2025.12.22 | ブルーベリー農場での歩合給はバケツ1杯で2.5~5豪ドル COURTESY OF MISAKO ISE | <img src="https://github.com/user-attachments/assets/c2549ddc-541d-42be-a7c7-5489176fc6cf" width=100></img> | <https://github.com/user-attachments/assets/c2549ddc-541d-42be-a7c7-5489176fc6cf> | [Newsweek 日本版 2 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568096.php) |
 | image-20251222150337 | 2025.12.22 | 豪政府当局から高橋宛ての書類は、ワーホリ労働者はFEGの保護の対象外と通達 | <img src="https://github.com/user-attachments/assets/5e7e249f-9149-488e-a93d-f4472789bbdd" width=100></img> | <https://github.com/user-attachments/assets/5e7e249f-9149-488e-a93d-f4472789bbdd> | [Newsweek 日本版 2 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568096.php) |
 | image-20251222150925 | 2025.12.22 | 高橋は、日本で技能実習生の搾取が問題化したが、ワーホリでは日本の若者が搾取に直面していると語る MIHO WATANABE FOR NEWSWEEK JAPAN | <img src="https://github.com/user-attachments/assets/8e431eac-1090-4b47-9d80-956ba1426a16" width=100></img> | <https://github.com/user-attachments/assets/8e431eac-1090-4b47-9d80-956ba1426a16> | [Newsweek 日本版 3 - 2025.9.5](https://www.newsweekjapan.jp/stories/world/2025/09/568097.php) |
-| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
-| image- | 2025.12.22 |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image-20250414171634 | 2025.12.22 | ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん 1 | <img src="https://github.com/user-attachments/assets/464510a0-4ef6-43fd-8059-7e04108e0fcb" width=100></img> | <https://github.com/user-attachments/assets/464510a0-4ef6-43fd-8059-7e04108e0fcb> | [ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん - 2017.8.31](https://iko-sumo.jp/2017/08/giravanz/) |
+| image-20250414171815 | 2025.12.22 | ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん 2 | <img src="https://github.com/user-attachments/assets/1b2fd020-5ff4-438b-ad16-b05f53f867f8" width=100></img> | <https://github.com/user-attachments/assets/1b2fd020-5ff4-438b-ad16-b05f53f867f8> | [ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん - 2017.8.31](https://iko-sumo.jp/2017/08/giravanz/) |
+| image-20250414172104 | 2025.12.22 | ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん 3 | <img src="https://github.com/user-attachments/assets/b8c07308-6a8c-4a3e-94ef-8d4a91df3c86" width=100></img> | <https://github.com/user-attachments/assets/b8c07308-6a8c-4a3e-94ef-8d4a91df3c86> | [ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん - 2017.8.31](https://iko-sumo.jp/2017/08/giravanz/) |
+| image-20250414172218 | 2025.12.22 | ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん 4 | <img src="https://github.com/user-attachments/assets/e5d6674e-cc25-4d5c-b521-b971ace53eb0" width=100></img> | <https://github.com/user-attachments/assets/e5d6674e-cc25-4d5c-b521-b971ace53eb0> | [ギラヴァンツ北九州にみる『北九州愛』　横手敏夫さん - 2017.8.31](https://iko-sumo.jp/2017/08/giravanz/) |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+| image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
 | image- |  |  | <!-- --> <img src="" width=100></img> | <> |  |
+
+
 
 
 ## Trips
