@@ -93,6 +93,9 @@
 | image-20250828 | 2025.8.28 |  | <img src="" width=100></img> | <> | - |
 
 
+| Image Name | Date Uploaded | URL Wiki | URL Local |
+| --- | --- | --- | --- |
+| Horse | 2026.4.17 | <img src="./images/eto_uma_daruma.png" width=100></img> | <img src="https://raw.githubusercontent.com/wiki/gitsunnie/image-store/images/eto_uma_daruma.png">  |
 
 
 
